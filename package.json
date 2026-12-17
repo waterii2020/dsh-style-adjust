@@ -1,0 +1,50 @@
+{
+  "name": "dsh-style-adjust",
+  "version": "1.4.0",
+  "private": false,
+  "type": "module",
+  "description": "Width-only ratio slider for the DeepSeek Harness conversation column, with live updates and 5% steps.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/waterii2020/dsh-style-adjust.git"
+  },
+  "homepage": "https://github.com/waterii2020/dsh-style-adjust#readme",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "ui",
+    "width",
+    "conversation"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "screenshots.json"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

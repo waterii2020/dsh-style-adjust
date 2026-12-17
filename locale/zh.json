@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "样式调整",
+    "description": "仅保留宽度比例拖拉条（底栏），拖动即时生效。",
+    "detail": "docs/DETAIL.md"
+  }
+}

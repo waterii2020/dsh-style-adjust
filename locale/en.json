@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Style Adjust",
+    "description": "Width slider only in the composer dock, with live updates.",
+    "detail": "docs/DETAIL.md"
+  }
+}
